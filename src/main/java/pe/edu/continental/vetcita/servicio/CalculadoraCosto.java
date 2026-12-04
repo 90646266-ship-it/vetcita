@@ -24,6 +24,9 @@ public class CalculadoraCosto {
     public static final BigDecimal PORCENTAJE_RECARGO_URGENCIA = new BigDecimal("0.40");
     public static final int MINIMO_VISITAS_FRECUENTE = 5;
     public static final BigDecimal DESCUENTO_FRECUENTE = new BigDecimal("10.00");
+    public static final int MINIMO_VISITAS_VIP = 10;
+    public static final BigDecimal DESCUENTO_VIP = new BigDecimal("20.00");
+    public static final BigDecimal COSTO_MINIMO_CITA = new BigDecimal("30.00");
 
     public BigDecimal calcular(Especie especie, LocalDateTime fechaHora, boolean esUrgencia, int visitasPrevias) {
         if (especie == null) {
@@ -60,15 +63,15 @@ public class CalculadoraCosto {
     }
 
     private BigDecimal aplicarDescuentoFrecuente(BigDecimal montoActual, int visitasPrevias) {
-        if (visitasPrevias >= 10) {
-            BigDecimal conDescuento = montoActual.subtract(new BigDecimal("20.00"));
-            return conDescuento.compareTo(new BigDecimal("30.00")) < 0 ? new BigDecimal("30.00") : conDescuento;
+        BigDecimal montoConDescuento = montoActual;
+        if (visitasPrevias >= MINIMO_VISITAS_VIP) {
+            montoConDescuento = montoActual.subtract(DESCUENTO_VIP);
+        } else if (visitasPrevias >= MINIMO_VISITAS_FRECUENTE) {
+            montoConDescuento = montoActual.subtract(DESCUENTO_FRECUENTE);
         }
-        if (visitasPrevias >= MINIMO_VISITAS_FRECUENTE) {
-            return montoActual.subtract(DESCUENTO_FRECUENTE);
-        }
-        return montoActual;
+        return montoConDescuento.max(COSTO_MINIMO_CITA);
     }
+
     public String procesarLote(List<SolicitudCita> solicitudes, Path rutaArchivoSalida) {
         StringBuilder aceptadas = new StringBuilder();
         StringBuilder rechazadas = new StringBuilder();
