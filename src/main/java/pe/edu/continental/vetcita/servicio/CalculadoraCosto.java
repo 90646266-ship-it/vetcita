@@ -12,6 +12,9 @@ import java.math.RoundingMode;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.time.DayOfWeek;
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
 import java.util.List;
 
 public class CalculadoraCosto {
@@ -22,11 +25,11 @@ public class CalculadoraCosto {
     public static final int MINIMO_VISITAS_FRECUENTE = 5;
     public static final BigDecimal DESCUENTO_FRECUENTE = new BigDecimal("10.00");
 
-    public BigDecimal calcular(Especie especie, int hora, boolean esUrgencia, int visitasPrevias) {
+    public BigDecimal calcular(Especie especie, LocalDateTime fechaHora, boolean esUrgencia, int visitasPrevias) {
         if (especie == null) {
             throw new IllegalArgumentException("La especie no puede ser nula.");
         }
-        validarHorario(hora);
+        validarHorario(fechaHora);
 
         BigDecimal costo = especie.getTarifaBase();
         costo = aplicarRecargoUrgencia(costo, esUrgencia);
@@ -35,7 +38,14 @@ public class CalculadoraCosto {
         return costo.setScale(2, RoundingMode.HALF_UP);
     }
 
-    private void validarHorario(int hora) {
+    private void validarHorario(LocalDateTime fechaHora) {
+        if (fechaHora == null) {
+            throw new HorarioNoAtendidoException("null");
+        }
+        if (fechaHora.getDayOfWeek() == DayOfWeek.SUNDAY) {
+            throw new HorarioNoAtendidoException("Domingo " + fechaHora.toLocalDate());
+        }
+        int hora = fechaHora.getHour();
         if (hora < HORA_APERTURA || hora > HORA_CIERRE) {
             throw new HorarioNoAtendidoException(hora);
         }
@@ -62,15 +72,16 @@ public class CalculadoraCosto {
         BigDecimal totalRecaudado = BigDecimal.ZERO.setScale(2, RoundingMode.HALF_UP);
         int conteoAceptadas = 0;
         int conteoRechazadas = 0;
+        DateTimeFormatter formato = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm");
 
         for (SolicitudCita solicitud : solicitudes) {
             try {
                 Especie especie = Especie.desdeTexto(solicitud.especie());
-                BigDecimal costo = calcular(especie, solicitud.hora(), solicitud.urgencia(), solicitud.visitasPrevias());
+                BigDecimal costo = calcular(especie, solicitud.fechaHora(), solicitud.urgencia(), solicitud.visitasPrevias());
                 totalRecaudado = totalRecaudado.add(costo);
                 conteoAceptadas++;
-                aceptadas.append(String.format("  - Mascota: %-10s | Especie: %-5s | Hora: %02d:00 | Costo: S/ %.2f%n",
-                        solicitud.mascota(), especie.name(), solicitud.hora(), costo));
+                aceptadas.append(String.format("  - Mascota: %-10s | Especie: %-5s | Fecha/Hora: %s | Costo: S/ %.2f%n",
+                        solicitud.mascota(), especie.name(), solicitud.fechaHora().format(formato), costo));
             } catch (CitaException e) {
                 conteoRechazadas++;
                 rechazadas.append(String.format("  - Mascota: %-10s | Motivo: %s%n",
