@@ -60,12 +60,15 @@ public class CalculadoraCosto {
     }
 
     private BigDecimal aplicarDescuentoFrecuente(BigDecimal montoActual, int visitasPrevias) {
-        if (visitasPrevias < MINIMO_VISITAS_FRECUENTE) {
-            return montoActual;
+        if (visitasPrevias >= 10) {
+            BigDecimal conDescuento = montoActual.subtract(new BigDecimal("20.00"));
+            return conDescuento.compareTo(new BigDecimal("30.00")) < 0 ? new BigDecimal("30.00") : conDescuento;
         }
-        return montoActual.subtract(DESCUENTO_FRECUENTE);
+        if (visitasPrevias >= MINIMO_VISITAS_FRECUENTE) {
+            return montoActual.subtract(DESCUENTO_FRECUENTE);
+        }
+        return montoActual;
     }
-
     public String procesarLote(List<SolicitudCita> solicitudes, Path rutaArchivoSalida) {
         StringBuilder aceptadas = new StringBuilder();
         StringBuilder rechazadas = new StringBuilder();
