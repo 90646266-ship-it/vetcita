@@ -38,6 +38,320 @@ Monto total recaudado: S/ 165.00
 [INFO] ------------------------------------------------------------------------
 === Pregunta 2 ===
 
+PS C:\Users\Estudiante\Downloads\vetcita_proyecto_base\vetcita> git log --oneline --graph --all
+*   78b3c17 (HEAD -> main, tag: v1.0.0, origin/main) release: fusionar develop para version 1.0.0
+|\
+| * ca663be (origin/develop, develop) merge: integrar feature/feriados en develop
+|/|
+| * 206a5be feat(reglas): rechazar atencion los domingos con HorarioNoAtendidoException
+| * ae904d8 refactor(dominio): reemplazar parametro hora por LocalDateTime en SolicitudCita
+|/
+* bfb02d6 feat(servicio): implementar CalculadoraCosto refactorizada y procesamiento por lotes
+* dedd027 feat(dominio): agregar enum Especie y jerarquia CitaException
+* 808fa5e chore: inicializar proyecto base e ignorar archivos generados
+
+Pregunta 2-b : comando que se uso , clean verify
+
+INFO] Scanning for projects...
+[INFO]
+[INFO] ---------------------< pe.edu.continental:vetcita >---------------------
+[INFO] Building VetCita - Evaluación final de Construcción de Software 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- clean:3.2.0:clean (default-clean) @ vetcita ---
+[INFO] Deleting C:\Users\Estudiante\Downloads\vetcita_proyecto_base\vetcita\target
+[INFO]
+[INFO] --- resources:3.4.0:resources (default-resources) @ vetcita ---
+[INFO] skip non existing resourceDirectory C:\Users\Estudiante\Downloads\vetcita_proyecto_base\vetcita\src\main\resources
+[INFO]
+[INFO] --- compiler:3.16.0:compile (default-compile) @ vetcita ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 11 source files with javac [debug release 26] to target\classes
+[INFO]
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ vetcita ---
+[INFO] skip non existing resourceDirectory C:\Users\Estudiante\Downloads\vetcita_proyecto_base\vetcita\src\test\resources
+[INFO]
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ vetcita ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO]
+[INFO] --- surefire:3.5.6:test (default-test) @ vetcita ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.5.6/surefire-api-3.5.6.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.5.6/surefire-api-3.5.6.jar (174 kB at 333 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.5.6/surefire-logger-api-3.5.6.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.5.6/surefire-shared-utils-3.5.6.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.5.6/surefire-extensions-api-3.5.6.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.5.6/maven-surefire-common-3.5.6.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.5.6/surefire-booter-3.5.6.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.5.6/surefire-booter-3.5.6.jar (123 kB at 1.0 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.5.6/surefire-extensions-spi-3.5.6.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.5.6/surefire-extensions-spi-3.5.6.jar (8.2 kB at 17 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/1.4.1/maven-resolver-util-1.4.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.5.6/surefire-extensions-api-3.5.6.jar (26 kB at 54 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/1.4.1/maven-resolver-api-1.4.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.5.6/surefire-logger-api-3.5.6.jar (14 kB at 28 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.4.0/maven-common-artifact-filters-3.4.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.4.0/maven-common-artifact-filters-3.4.0.jar (58 kB at 101 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.5.2/plexus-java-1.5.2.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/1.4.1/maven-resolver-util-1.4.1.jar (168 kB at 270 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.9.1/asm-9.9.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/1.4.1/maven-resolver-api-1.4.1.jar (149 kB at 240 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/thoughtworks/qdox/qdox/2.2.0/qdox-2.2.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.5.2/plexus-java-1.5.2.jar (57 kB at 87 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.5.6/maven-surefire-common-3.5.6.jar (317 kB at 452 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.9.1/asm-9.9.1.jar (126 kB at 175 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/com/thoughtworks/qdox/qdox/2.2.0/qdox-2.2.0.jar (353 kB at 350 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.5.6/surefire-shared-utils-3.5.6.jar (3.0 MB at 2.2 MB/s)
+[INFO]
+[INFO] --- jar:3.4.2:jar (default-jar) @ vetcita ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/file-management/3.1.0/file-management-3.1.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/file-management/3.1.0/file-management-3.1.0.jar (36 kB at 101 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.1/plexus-utils-4.0.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/3.6.2/maven-archiver-3.6.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.9.2/plexus-archiver-4.9.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.4.2/plexus-io-3.4.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.26.1/commons-compress-1.26.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/3.6.2/maven-archiver-3.6.2.jar (27 kB at 305 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.1/plexus-utils-4.0.1.jar (193 kB at 1.6 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.16.1/commons-codec-1.16.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar (658 kB at 2.5 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/iq80/snappy/snappy/0.4/snappy-0.4.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.16.1/commons-codec-1.16.1.jar (365 kB at 1.3 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/tukaani/xz/1.9/xz-1.9.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/iq80/snappy/snappy/0.4/snappy-0.4.jar (58 kB at 167 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/github/luben/zstd-jni/1.5.5-11/zstd-jni-1.5.5-11.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.26.1/commons-compress-1.26.1.jar (1.1 MB at 3.1 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.4.2/plexus-io-3.4.2.jar (79 kB at 211 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/tukaani/xz/1.9/xz-1.9.jar (116 kB at 309 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.9.2/plexus-archiver-4.9.2.jar (225 kB at 505 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/com/github/luben/zstd-jni/1.5.5-11/zstd-jni-1.5.5-11.jar (6.8 MB at 5.0 MB/s)
+[INFO] Building jar: C:\Users\Estudiante\Downloads\vetcita_proyecto_base\vetcita\target\vetcita.jar
+[INFO]
+[INFO] --- dependency:3.9.0:copy-dependencies (copiar-dependencias) @ vetcita ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/2.0.0/doxia-sink-api-2.0.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/2.0.0/doxia-sink-api-2.0.0.jar (11 kB at 149 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/4.0.0/maven-reporting-api-4.0.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-impl/4.0.0/maven-reporting-impl-4.0.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-site-model/2.0.0/doxia-site-model-2.0.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-core/2.0.0/doxia-core-2.0.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-text/1.12.0/commons-text-1.12.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-impl/4.0.0/maven-reporting-impl-4.0.0.jar (21 kB at 265 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-integration-tools/2.0.0/doxia-integration-tools-2.0.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/4.0.0/maven-reporting-api-4.0.0.jar (9.8 kB at 104 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-site-renderer/2.0.0/doxia-site-renderer-2.0.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-site-model/2.0.0/doxia-site-model-2.0.0.jar (86 kB at 728 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-skin-model/2.0.0/doxia-skin-model-2.0.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-core/2.0.0/doxia-core-2.0.0.jar (168 kB at 1.2 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml5/2.0.0/doxia-module-xhtml5-2.0.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-text/1.12.0/commons-text-1.12.0.jar (251 kB at 1.7 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-velocity/2.2.0/plexus-velocity-2.2.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-velocity/2.2.0/plexus-velocity-2.2.0.jar (5.7 kB at 25 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-apt/2.0.0/doxia-module-apt-2.0.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml5/2.0.0/doxia-module-xhtml5-2.0.0.jar (17 kB at 74 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xdoc/2.0.0/doxia-module-xdoc-2.0.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xdoc/2.0.0/doxia-module-xdoc-2.0.0.jar (35 kB at 113 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.plexus/0.9.0.M4/org.eclipse.sisu.plexus-0.9.0.M4.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-apt/2.0.0/doxia-module-apt-2.0.0.jar (54 kB at 173 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.inject/0.9.0.M4/org.eclipse.sisu.inject-0.9.0.M4.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-integration-tools/2.0.0/doxia-integration-tools-2.0.0.jar (50 kB at 69 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-classworlds/2.6.0/plexus-classworlds-2.6.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.plexus/0.9.0.M4/org.eclipse.sisu.plexus-0.9.0.M4.jar (216 kB at 296 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.10.1/plexus-archiver-4.10.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.10.1/plexus-archiver-4.10.1.jar (230 kB at 241 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.20.0/commons-io-2.20.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-site-renderer/2.0.0/doxia-site-renderer-2.0.0.jar (44 kB at 42 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.inject/0.9.0.M4/org.eclipse.sisu.inject-0.9.0.M4.jar (305 kB at 290 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-skin-model/2.0.0/doxia-skin-model-2.0.0.jar (16 kB at 15 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/airlift/aircompressor/0.27/aircompressor-0.27.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-classworlds/2.6.0/plexus-classworlds-2.6.0.jar (53 kB at 49 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/tukaani/xz/1.10/xz-1.10.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/airlift/aircompressor/0.27/aircompressor-0.27.jar (255 kB at 215 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/github/luben/zstd-jni/1.5.7-4/zstd-jni-1.5.7-4.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/tukaani/xz/1.10/xz-1.10.jar (169 kB at 142 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.19.0/commons-lang3-3.19.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.19.0/commons-lang3-3.19.0.jar (709 kB at 510 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.5.1/plexus-io-3.5.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar (375 kB at 255 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-i18n/1.0.0/plexus-i18n-1.0.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.20.0/commons-io-2.20.0.jar (564 kB at 380 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-dependency-analyzer/1.16.0/maven-dependency-analyzer-1.16.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.5.1/plexus-io-3.5.1.jar (80 kB at 52 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-dependency-tree/3.3.0/maven-dependency-tree-3.3.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-i18n/1.0.0/plexus-i18n-1.0.0.jar (10 kB at 6.5 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-artifact-transfer/0.13.1/maven-artifact-transfer-0.13.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-dependency-analyzer/1.16.0/maven-dependency-analyzer-1.16.0.jar (45 kB at 29 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-component-annotations/2.0.0/plexus-component-annotations-2.0.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-artifact-transfer/0.13.1/maven-artifact-transfer-0.13.1.jar (159 kB at 96 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/velocity/velocity-engine-core/2.4.1/velocity-engine-core-2.4.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-dependency-tree/3.3.0/maven-dependency-tree-3.3.0.jar (43 kB at 23 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/velocity/tools/velocity-tools-generic/3.1/velocity-tools-generic-3.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-component-annotations/2.0.0/plexus-component-annotations-2.0.0.jar (4.2 kB at 2.2 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/commons-beanutils/commons-beanutils/1.9.4/commons-beanutils-1.9.4.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/velocity/tools/velocity-tools-generic/3.1/velocity-tools-generic-3.1.jar (217 kB at 109 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.2/commons-logging-1.2.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/commons-beanutils/commons-beanutils/1.9.4/commons-beanutils-1.9.4.jar (247 kB at 121 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.2/commons-logging-1.2.jar (62 kB at 30 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-digester3/3.2/commons-digester3-3.2.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/velocity/velocity-engine-core/2.4.1/velocity-engine-core-2.4.1.jar (516 kB at 241 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/github/cliftonlabs/json-simple/3.0.2/json-simple-3.0.2.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-digester3/3.2/commons-digester3-3.2.jar (242 kB at 109 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/com/github/cliftonlabs/json-simple/3.0.2/json-simple-3.0.2.jar (35 kB at 16 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar (588 kB at 260 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar (1.1 MB at 463 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/com/github/luben/zstd-jni/1.5.7-4/zstd-jni-1.5.7-4.jar (7.4 MB at 2.9 MB/s)
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  11.897 s
+[INFO] Finished at: 2026-12-04T08:27:11-05:00
+[INFO] ------------------------------------------------------------------------
+
+
+
 === Pregunta 3 ===
+3.A
+C:\Program Files\JetBrains\IntelliJ IDEA 2026.1\plugins\maven\lib\maven3\bin\mvn.cmd -Didea.version=2026.1 -Dmaven.ext.class.path=C:\Program Files\JetBrains\IntelliJ IDEA 2026.1\plugins\maven\lib\intellij.maven.rt\maven-event-listener.jar -Djansi.passthrough=true -Dstyle.color=always -Dmaven.repo.local=C:\Users\Estudiante\.m2\repository test -f pom.xml
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/C:/Program%20Files/JetBrains/IntelliJ%20IDEA%202026.1/plugins/maven/lib/maven3/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+WARNING: Final field _cipher in class org.sonatype.plexus.components.sec.dispatcher.DefaultSecDispatcher has been mutated reflectively by class org.eclipse.sisu.bean.BeanPropertyField in unnamed module @6ab7a896 (file:/C:/Program%20Files/JetBrains/IntelliJ%20IDEA%202026.1/plugins/maven/lib/maven3/lib/org.eclipse.sisu.inject-0.9.0.M4.jar)
+WARNING: Use --enable-final-field-mutation=ALL-UNNAMED to avoid a warning
+WARNING: Mutating final fields will be blocked in a future release unless final field mutation is enabled
+[INFO] Scanning for projects...
+[INFO]
+[INFO] ---------------------< pe.edu.continental:vetcita >---------------------
+[INFO] Building VetCita - Evaluaci�n final de Construcci�n de Software 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- resources:3.3.1:resources (default-resources) @ vetcita ---
+[INFO] skip non existing resourceDirectory C:\Users\Estudiante\Downloads\vetcita_proyecto_base\vetcita\src\main\resources
+[INFO]
+[INFO] --- compiler:3.16.0:compile (default-compile) @ vetcita ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 11 source files with javac [debug release 26] to target\classes
+[INFO]
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ vetcita ---
+[INFO] skip non existing resourceDirectory C:\Users\Estudiante\Downloads\vetcita_proyecto_base\vetcita\src\test\resources
+[INFO]
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ vetcita ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO]
+[INFO] --- surefire:3.5.6:test (default-test) @ vetcita ---
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.271 s
+[INFO] Finished at: 2026-12-04T08:35:18-05:00
+[INFO] ------------------------------------------------------------------------
+
+
+Log online
+PS C:\Users\Estudiante\Downloads\vetcita_proyecto_base\vetcita> git log --oneline -n 4
+daf1a56 (HEAD -> main) refactor(costo): extraer constantes para descuento VIP y costo minimo
+c9f7a31 feat(costo): implementar descuento de 20 soles desde 10 visitas con piso de 30 soles
+d87e3eb (origin/main) fix(test): corregir valor esperado en prueba inicial de tarifa base
+c5bb43d ci: configurar GitHub Actions con JUnit 5 y prueba inicial fallida
+
+
+3B
+PS C:\Users\Estudiante\Downloads\vetcita_proyecto_base\vetcita> mvn compile exec:java
+[INFO] Scanning for projects...
+[INFO]
+[INFO] ---------------------< pe.edu.continental:vetcita >---------------------
+[INFO] Building VetCita - Evaluación final de Construcción de Software 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- resources:3.4.0:resources (default-resources) @ vetcita ---
+[INFO] skip non existing resourceDirectory C:\Users\Estudiante\Downloads\vetcita_proyecto_base\vetcita\src\main\resources
+[INFO]
+[INFO] --- compiler:3.16.0:compile (default-compile) @ vetcita ---
+[INFO] Recompiling the module because of added or removed source files.
+[INFO] Compiling 14 source files with javac [debug release 26] to target\classes
+[INFO]
+[INFO] --- exec:3.6.1:java (default-cli) @ vetcita ---
+dic 04, 2026 9:01:53 A. M. org.hibernate.jpa.internal.util.LogHelper logPersistenceUnitInformation
+INFO: HHH008540: Processing PersistenceUnitInfo [name: vetcita]
+dic 04, 2026 9:01:53 A. M. org.hibernate.Version logVersion
+INFO: HHH000001: Hibernate ORM core version 7.4.15.Final
+dic 04, 2026 9:01:53 A. M. org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProvider configure
+WARN: HHH10001002: Using built-in connection pool (not intended for production use)
+dic 04, 2026 9:01:54 A. M. org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator logConnectionInfo
+INFO: HHH10001005: Database info:
+        Database JDBC URL [jdbc:postgresql://localhost:5433/vetcita]
+        Database driver: PostgreSQL JDBC Driver
+        Database dialect: PostgreSQLDialect
+        Database version: 18.7
+        Default catalog/schema: vetcita/public
+        Autocommit mode: false
+        Isolation level: READ_COMMITTED
+        JDBC fetch size: none
+        Pool: DriverManagerConnectionProvider
+        Minimum pool size: 1
+        Maximum pool size: 20
+dic 04, 2026 9:01:55 A. M. org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator initiateService
+INFO: HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: create table citas (id bigint generated by default as identity, costo numeric(10,2) not null, fecha_hora timestamp(6) not null, urgencia boolean not null, mascota_id bigint not null, primary key (id))
+Hibernate: create table mascotas (id bigint generated by default as identity, especie varchar(30) not null, nombre varchar(100) not null, visitas_previas integer not null, primary key (id))
+Hibernate: alter table if exists citas add constraint FKmoh4y7wq0bqnr9hf70j2m8hjk foreign key (mascota_id) references mascotas
+Hibernate: insert into mascotas (especie,nombre,visitas_previas) values (?,?,?)
+Hibernate: insert into mascotas (especie,nombre,visitas_previas) values (?,?,?)
+Hibernate: insert into citas (costo,fecha_hora,mascota_id,urgencia) values (?,?,?,?)
+Hibernate: insert into citas (costo,fecha_hora,mascota_id,urgencia) values (?,?,?,?)
+Hibernate: insert into citas (costo,fecha_hora,mascota_id,urgencia) values (?,?,?,?)
+=== LISTADO DE CITAS DEL DÍA (2026-12-05) ===
+Hibernate: select c1_0.id,c1_0.costo,c1_0.fecha_hora,c1_0.mascota_id,m1_0.id,m1_0.especie,m1_0.nombre,m1_0.visitas_previas,c1_0.urgencia from citas c1_0 join mascotas m1_0 on m1_0.id=c1_0.mascota_id where c1_0.fecha_hora between ? and ? order by c1_0.fecha_hora
+Hora: 09:00 | Mascota: Firulais   | Especie: PERRO | Costo: S/ 60,00
+Hora: 11:00 | Mascota: Michi      | Especie: GATO  | Costo: S/ 60,00
+Hora: 15:00 | Mascota: Firulais   | Especie: PERRO | Costo: S/ 84,00
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.624 s
+[INFO] Finished at: 2026-12-04T09:01:56-05:00
+[INFO] ------------------------------------------------------------------------
 
 === Pregunta 4 ===
+Container vetcita-db Healthy
+vetcita-app  | Dec 04, 2026 2:16:30 PM org.hibernate.jpa.internal.util.LogHelper logPersistenceUnitInformation
+vetcita-app  | INFO: HHH008540: Processing PersistenceUnitInfo [name: vetcita]
+vetcita-app  | Dec 04, 2026 2:16:30 PM org.hibernate.Version logVersion
+vetcita-app  | INFO: HHH000001: Hibernate ORM core version 7.4.15.Final
+vetcita-app  | Dec 04, 2026 2:16:30 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProvider configure
+vetcita-app  | WARN: HHH10001002: Using built-in connection pool (not intended for production use)
+vetcita-app  | Dec 04, 2026 2:16:30 PM org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator logConnectionInfo
+vetcita-app  | INFO: HHH10001005: Database info:
+vetcita-app  |  Database JDBC URL [jdbc:postgresql://db:5432/vetcita]
+vetcita-app  |  Database driver: PostgreSQL JDBC Driver
+vetcita-app  |  Database dialect: PostgreSQLDialect
+vetcita-app  |  Database version: 18.7
+vetcita-app  |  Default catalog/schema: vetcita/public
+vetcita-app  |  Autocommit mode: false
+vetcita-app  |  Isolation level: READ_COMMITTED
+vetcita-app  |  JDBC fetch size: none
+vetcita-app  |  Pool: DriverManagerConnectionProvider
+vetcita-app  |  Minimum pool size: 1
+vetcita-app  |  Maximum pool size: 20
+vetcita-app  | Dec 04, 2026 2:16:31 PM org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator initiateService
+vetcita-app  | INFO: HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+vetcita-app  | Hibernate: create table citas (id bigint generated by default as identity, costo numeric(10,2) not null, fecha_hora timestamp(6) not null, urgencia boolean not null, mascota_id bigint not null, primary key (id))
+vetcita-app  | Hibernate: create table mascotas (id bigint generated by default as identity, especie varchar(30) not null, nombre varchar(100) not null, visitas_previas integer not null, primary key (id))
+vetcita-app  | Hibernate: alter table if exists citas add constraint FKmoh4y7wq0bqnr9hf70j2m8hjk foreign key (mascota_id) references mascotas
+vetcita-app  | Hibernate: insert into mascotas (especie,nombre,visitas_previas) values (?,?,?)
+vetcita-app  | Hibernate: insert into mascotas (especie,nombre,visitas_previas) values (?,?,?)
+vetcita-app  | Hibernate: insert into citas (costo,fecha_hora,mascota_id,urgencia) values (?,?,?,?)
+vetcita-app  | Hibernate: insert into citas (costo,fecha_hora,mascota_id,urgencia) values (?,?,?,?)
+vetcita-app  | Hibernate: insert into citas (costo,fecha_hora,mascota_id,urgencia) values (?,?,?,?)
+vetcita-app  | === LISTADO DE CITAS DEL DÍA (2026-12-05) ===
+vetcita-app  | Hibernate: select c1_0.id,c1_0.costo,c1_0.fecha_hora,c1_0.mascota_id,m1_0.id,m1_0.especie,m1_0.nombre,m1_0.visitas_previas,c1_0.urgencia from citas c1_0 join mascotas m1_0 on m1_0.id=c1_0.mascota_id where c1_0.fecha_hora between ? and ? order by c1_0.fecha_hora
+vetcita-app  | Hora: 09:00 | Mascota: Firulais   | Especie: PERRO | Costo: S/ 60.00
+vetcita-app  | Hora: 11:00 | Mascota: Michi      | Especie: GATO  | Costo: S/ 60.00
+vetcita-app  | Hora: 15:00 | Mascota: Firulais   | Especie: PERRO | Costo: S/ 84.00
+vetcita-app exited with code 0
+
