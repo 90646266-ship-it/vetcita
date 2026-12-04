@@ -1,0 +1,24 @@
+name: CI VetCita
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar código fuente
+        uses: actions/checkout@v4
+
+      - name: Configurar Java 26 (Temurin) y caché de Maven
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '26'
+          cache: 'maven'
+
+      - name: Compilar y ejecutar pruebas con Maven
+        run: mvn -B verify
