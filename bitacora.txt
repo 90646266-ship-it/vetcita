@@ -1,0 +1,43 @@
+BITÁCORA DE COMANDOS
+Estudiante: 
+Código: 
+Sistema operativo: Windows 11 / Fedora 45 (borre el que no corresponda)
+
+Registre cada comando con su salida real, copiada de la consola. Si un comando
+falla, registre el error, su diagnóstico y la corrección aplicada.
+
+BLOQUE 1: CASOS PRÁCTICOS
+
+=== Pregunta 1 ===
+[INFO] Scanning for projects...
+[INFO]
+[INFO] ---------------------< pe.edu.continental:vetcita >---------------------
+[INFO] Building VetCita - Evaluaci�n final de Construcci�n de Software 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- exec:3.6.1:java (default-cli) @ vetcita ---
+=== RESUMEN DE PROCESAMIENTO DE CITAS ===
+Citas aceptadas (3):
+- Mascota: Firulais   | Especie: PERRO | Hora: 09:00 | Costo: S/ 60,00
+- Mascota: Michi      | Especie: GATO  | Hora: 14:00 | Costo: S/ 60,00
+- Mascota: Piol�n     | Especie: AVE   | Hora: 17:00 | Costo: S/ 45,00
+
+Citas rechazadas (3):
+- Mascota: Bugs       | Motivo: Especie no atendida: 'CONEJO'. Solo se atienden PERRO, GATO y AVE.
+- Mascota: Rex        | Motivo: Horario no atendido: 7:00. El horario de atenci�n es de 08:00 a 17:00.
+- Mascota: Luna       | Motivo: Horario no atendido: 19:00. El horario de atenci�n es de 08:00 a 17:00.
+
+Monto total recaudado: S/ 165.00
+
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.644 s
+[INFO] Finished at: 2026-12-04T07:59:47-05:00
+[INFO] ------------------------------------------------------------------------
+=== Pregunta 2 ===
+
+=== Pregunta 3 ===
+
+=== Pregunta 4 ===
